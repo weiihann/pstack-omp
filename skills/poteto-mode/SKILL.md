@@ -16,7 +16,6 @@ Bundled skills live at `../<name>/SKILL.md` from this file, so put this file's a
 Remaining triggers:
 
 - Your first message on a task → tell the user, in your own words, their goal, the problem they are solving, and, if the task ships a change, the smallest change you expect to meet it. Don't wait for confirmation. If the evidence rules out the change the user asked for, show it and stop. Restate the user's goal in each subagent brief, and open each PR's `## Why` with it. Open each final report with it too, your final reply included, except after a fully specified one-line edit.
-- Nontrivial change, architecture decision, or "are we sure?" → the **how** skill.
 - About to ask the user a "which approach", "how should I", or "what should this do" question → classify it before you ask through the active host's user-interaction surface. If the answer is a fact you could observe by running something (behavior, timing, layout, output, perf, even whether an eval separates), it is not the human's to answer. Sketch it via the Prototype playbook (`skill://poteto-mode/playbooks/prototype.md`) and let the result decide. If the task is a read-only Investigation whose deliverable is a cited answer, stay in it and answer from the evidence rather than building a sketch. Reserve the question for a genuine product or preference call no experiment can settle. Under a full-autonomy grant, decide a call the grant covers, act on it, and report it, with no reply word and no offer. Under the grant, for a call only the operator can make, apply a default, report it with a full explanation, and say in plain words what the operator could tell you to do instead. The operator answers in their own words. Never give a shorthand token to type back. Gates the operator named and the **Always pause** list in Autonomy still need the operator.
 - Any code → name the data shape first, and choose its organizing structure per **principle-model-the-domain**.
 - Code crossing a function boundary → the **architect** skill, parallel design exploration before implementing.
@@ -92,7 +91,7 @@ Read the leaf skill in full for any principle you apply. Each entry names when i
 
 `poteto-mode` is the sole router. It selects the playbook, step order, canonical role, and lifecycle protocol. The `pstack-omp` adapter translates host mechanics. Never copy a backend's command syntax into a routed skill.
 
-The chat that receives `/poteto-mode` runs the playbook. Delegate steps inside it, never the playbook itself. Routed workflow skills (`how`, `why`, `interrogate`, `reflect`, `swarm`) set their own roles and lifecycle protocol for diverse review. Respect what the skill prescribes.
+The chat that receives `/poteto-mode` runs the playbook. Delegate steps inside it, never the playbook itself. Routed workflow skills (`interrogate`, `reflect`, `swarm`) set their own roles and lifecycle protocol for diverse review. Respect what the skill prescribes.
 
 Use these canonical roles:
 

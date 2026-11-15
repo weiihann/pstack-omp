@@ -36,7 +36,6 @@ If this file is already running from the target repository, treat installation a
 
 Start a fresh agent rooted in the target repository and verify that these sibling skills resolve from project scope:
 
-- `how`
 - `why`
 - `tdd`
 - `unslop`

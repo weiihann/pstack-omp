@@ -38,10 +38,10 @@ child.
 The default role-to-model mapping is the shape shown in step 5 below. Read the
 selected configuration path when it exists and treat its concrete values and its
 `# budget` line as the current choices; otherwise start from those defaults. A
-line whose role is not in step 5, such as `how critics`, is from a retired role.
-Drop it. If the file contains only role aliases the current OMP settings cannot
-honor, treat those aliases as stale inactive state and start from the detected
-models.
+line whose role is not in step 5, such as `how explorer` or `why investigators`,
+is from a retired role. Drop it. If the file contains only role aliases the
+current OMP settings cannot honor, treat those aliases as stale inactive state
+and start from the detected models.
 
 ### 3. Budget, map, and confirm
 
@@ -119,10 +119,6 @@ perf-issue: <implementer-model>
 hillclimb: <implementer-model>
 judgment and prose: <reviewer-model>
 hardest tasks: inherit-parent
-how explorer: <explorer-model>
-how explainer: <synthesizer-model>
-why investigators: <researcher-model>
-why synthesizer: <synthesizer-model>
 reflect tooling: <researcher-model>
 reflect judgment: <reviewer-model>
 reflect divergent: <designer-model>
