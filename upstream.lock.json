@@ -2,7 +2,7 @@
   "repository": "https://github.com/cursor/plugins.git",
   "ref": "main",
   "path": "pstack",
-  "commit": "bf0c7cd80abdbf7fe47b634978a7d1b4071f71a7",
+  "commit": "7a583913eb1b8d1a0ee76753d1a2cf072e7b54f9",
   "protectedPrefixes": [
     "skills/poteto-mode/",
     "skills/pstack-omp/",
@@ -24,9 +24,6 @@
     "skills/poteto-help/references/recipes.md",
     "skills/recall/SKILL.md",
     "skills/reflect/SKILL.md",
-    "skills/reflect/references/divergent-reviewer.md",
-    "skills/reflect/references/judgment-reviewer.md",
-    "skills/reflect/references/tooling-reviewer.md",
     "skills/setup-pstack/SKILL.md",
     "skills/show-me-your-work/SKILL.md",
     "skills/swarm/SKILL.md",

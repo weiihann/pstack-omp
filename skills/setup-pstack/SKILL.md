@@ -38,10 +38,11 @@ child.
 The default role-to-model mapping is the shape shown in step 5 below. Read the
 selected configuration path when it exists and treat its concrete values and its
 `# budget` line as the current choices; otherwise start from those defaults. A
-line whose role is not in step 5, such as `how explorer` or `why investigators`,
-is from a retired role. Drop it. If the file contains only role aliases the
-current OMP settings cannot honor, treat those aliases as stale inactive state
-and start from the detected models.
+line whose role is not in step 5, such as `hardest tasks`, `architect runners`,
+`reflect tooling`, `reflect judgment`, `reflect divergent`, `reflect synthesizer`,
+`how explorer`, or `why investigators`, is from a retired role. Drop it. If the
+file contains only role aliases the current OMP settings cannot honor, treat
+those aliases as stale inactive state and start from the detected models.
 
 ### 3. Budget, map, and confirm
 
@@ -84,9 +85,9 @@ that no pstack role can receive a different model in this session and do not
 present the portable defaults as an assignment or overwrite an existing role
 configuration with inactive aliases.
 
-For panel roles (`arena runners`, `architect runners`, and `interrogate
-reviewers`), one child runs per entry, so list length controls
-fan-out. Prefer diversity for judgment-sensitive panels. `arena cross-judge pool`
+For panel roles (`arena runners` and `interrogate reviewers`), one child runs per
+entry, so list length controls fan-out. Prefer diversity for judgment-sensitive
+panels. `arena cross-judge pool`
 is also a list, but Arena runs one judge. It tries only values from a family other
 than the parent's, in list order, so order it by preference. An `inherit-parent`
 value never judges. `swarm workers` is the default choice for every worker unless
@@ -118,15 +119,9 @@ bug-fix: <implementer-model>
 perf-issue: <implementer-model>
 hillclimb: <implementer-model>
 judgment and prose: <reviewer-model>
-hardest tasks: inherit-parent
-reflect tooling: <researcher-model>
-reflect judgment: <reviewer-model>
-reflect divergent: <designer-model>
-reflect synthesizer: <synthesizer-model>
 arena runners: <designer-model>, <planner-model>, <implementer-model>
 arena cross-judge pool: <reviewer-model>, <planner-model>, <designer-model>
 swarm workers: <implementer-model>
-architect runners: <designer-model>, <planner-model>, <reviewer-model>
 interrogate reviewers: <reviewer-model>, <planner-model>, <designer-model>
 ```
 

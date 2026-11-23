@@ -66,7 +66,7 @@ When the flat schema is active:
 {
   "name": "parser-overflow-worker",
   "agent": "poteto-agent",
-  "task": "GOAL\n...\n\nROLE\n...\n\nSCOPE\n...\n\nCONTEXT\n...\n\nACCEPTANCE\n...\n\nVERIFY\n...\n\nTIMEBOX\n...\n\nFORBIDDEN\n...\n\nREPORT\n...\n\nSTANDING\n...",
+  "task": "Read /abs/path/to/poteto-mode/worker.md before anything else.\n\nGOAL\n...\n\nROLE\n...\n\nSCOPE\n...\n\nCONTEXT\n...\n\nACCEPTANCE\n...\n\nVERIFY\n...\n\nTIMEBOX\n...\n\nFORBIDDEN\n...\n\nREPORT\n...\n\nSTANDING\n...",
   "isolated": true
 }
 ```
@@ -120,6 +120,8 @@ Background task results arrive through the host's async result delivery. Record 
 A task result is evidence, not completion. The root inspects the artifact and runs verification.
 
 ## Brief shape
+
+Under `poteto-mode`, a brief's first line is the `Read <path>/worker.md before anything else.` pointer that poteto-mode's kickoff trigger names, with `<path>` the absolute path of the `poteto-mode` skill folder. Each batch item carries it in its own `task`, not only in shared `context`.
 
 A dispatch is forbidden until its brief contains:
 
